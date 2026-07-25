@@ -113,13 +113,11 @@ span {
 
 .nav-cart i {
     font-size: 30px;
-
 }
 
 .nav-cart {
     font-size: 0.85rem;
     font-weight: 700;
-
 }
 
 /** Panel **/
@@ -131,8 +129,6 @@ span {
     color: white;
     align-items: center;
     justify-content: space-evenly;
-
-
 }
 
 .panel-ops p {
@@ -149,7 +145,6 @@ span {
 .panel-deals {
     font-size: 0.9rem;
     font-weight: 700;
-
 }
 
 /** hero section**/
@@ -225,7 +220,6 @@ span {
     align-items: center;
     margin-top: 0.75rem;
     margin-bottom: 0.75rem;
-    
 }
 
 /**footer**/
@@ -266,7 +260,6 @@ ul a {
     font-size: 0.85rem;
     margin-top: 10px;
     color: #999999;
-
 }
 
 /**foot-panel3**/
